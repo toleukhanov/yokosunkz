@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>YokoSun Products</title>
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<link href="https://fonts.googleapis.com" rel="preconnect" />
+	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+		rel="stylesheet" />
+	<style type="text/tailwindcss">
+		:root {
+      --header-bg: #4A47A3;
+      --title-color: #2D3748;
+      --badge-bg: #2D3748;
+      --grid-gap: 20px;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .uniform-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--grid-gap);
+    }
+    .card {
+      border-radius: 18px;
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 250px; 
+    }
+    .card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    }
+    @media (min-width: 768px) {
+      .uniform-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+     @media (min-width: 1280px) {
+      .uniform-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+	<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+		<header class="bg-[var(--header-bg)] text-white">
+			<div class="container mx-auto px-6 py-4 flex items-center justify-between">
+				<h1 class="text-2xl font-bold">YokoSun</h1>
+				<nav class="hidden md:flex items-center gap-8">
+					<a class="text-sm font-medium hover:text-gray-300 transition-colors" href="#">Products</a>
+					<a class="text-sm font-medium hover:text-gray-300 transition-colors" href="#">About</a>
+					<a class="text-sm font-medium hover:text-gray-300 transition-colors" href="#">Contact</a>
+				</nav>
+				<div class="flex items-center gap-4">
+					<div class="flex items-center gap-4">
+						<a class="hover:text-gray-300 transition-colors" href="#">
+							<svg fill="currentColor" height="20" viewBox="0 0 16 16" width="20"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z">
+								</path>
+							</svg>
+						</a>
+						<a class="hover:text-gray-300 transition-colors" href="#">
+							<svg fill="currentColor" height="20" viewBox="0 0 16 16" width="20"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.282.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.231 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.843-.038 1.096-.047 3.232-.047h.001zM8 4.438c-1.963 0-3.563 1.6-3.563 3.563s1.6 3.563 3.563 3.563 3.563-1.6 3.563-3.563S9.963 4.438 8 4.438zm0 5.938c-1.312 0-2.375-1.063-2.375-2.375S6.688 5.625 8 5.625s2.375 1.063 2.375 2.375-1.063 2.375-2.375 2.375zm4.875-5.938a.875.875 0 1 0 0-1.75.875.875 0 0 0 0 1.75z">
+								</path>
+							</svg>
+						</a>
+					</div>
+					<button class="flex items-center gap-2 text-sm font-medium hover:text-gray-300 transition-colors">
+						<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px"
+							xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24ZM40,128a88.13,88.13,0,0,1,15.86-49.53L94.3,121.75a24,24,0,0,0,0,12.5l-38.44,43.28A88.13,88.13,0,0,1,40,128Zm88,88a88.2,88.2,0,0,1-49.53-15.86l43.28-38.44a24,24,0,0,0,12.5,0l43.28,38.44A88.2,88.2,0,0,1,128,216Zm49.53-15.86L139.09,156.86a24,24,0,0,0,0-25.72L182.41,87.86A88,88,0,0,1,177.53,200.14ZM196.14,112H150.31a40,40,0,0,1-44.62-44.62V22.06a88,88,0,0,1,90.45,89.94Z">
+							</path>
+						</svg>
+						<span>EN</span>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main class="container mx-auto px-6 py-12">
+			<h2 class="text-4xl font-bold text-[var(--title-color)] mb-10">YokoSun Products</h2>
+			<div class="uniform-grid">
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Diapers"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSkQp5Kugh0Uzx7r-PZWHRcXM-01HD0wlUFEcDwVh28cpsLmszQan2zFlQ8C2v2pYdSOgJrRoY3sKw4Mx_1l0nivlprOatTB7jM5hzbnDxnArtLHDMB37oYklkz74lSTHNki1_neQxf9jb1w0BpTAwjONOQ6jhwvidRfQ3FslMUvBM-CHz0fL3Wbn_-dfi7ukptKuoKrKflv6LywdcvqfXIGskDzppslmRqAAJaj5dwhBlDKk2N5RcqhojLCvfqnupLLXM5WdedMvK" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-purple-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Diapers</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Premium Care</h3>
+						<p class="text-sm text-gray-600 mt-1">Soft &amp; Absorbent</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Pull-up Diapers"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0V3LAANZxdU-lFPH7kgOoegrt2ZZ1rnDxWU8z0vCqO4s_GZnfGReZSS_K6pQoGmnwo0JSwQ4Qsf5DmDv842KPPi2TdO5CGXGFfZ3siwuZEXZ8yxmYJAwWjsVETGXRkhI9DS-P-sqCHRTIeo6EE45JD1t_nF0fW1RTJeNxsaoJRkwXI11wJB9HX8GnWXJZ9-qHveZc9q3khmix9XrmqqONJz-tAtumv-p68iulJdOwPawCesJlYkQwe26sfYXGnlwmiYb4Xw_saoqm" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-orange-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Pull-ups</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Easy Ups</h3>
+						<p class="text-sm text-gray-600 mt-1">For Active Toddlers</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Liners"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuALbaW2ZBVd36sYpkE6PvP4n-oIi5BVOEaodZYAdepPpe_mqFf9Pwp6BLyFIrX4bX6H3DNazdHVlC3eK3AxeNRDSo82Qt41nz8pIcembzEDmcnsF324nK3_USmya-xmzXzwDEMMfXHba8bw8RqbBaYSBsgjTGpB6KpCg3wONmmKMVxfrWQRk5TpPOEMZQhPFnbNOAzoc6pDhBxb1DO_mQUPD64YXoO-M8Fkve9HXlWAh2x7KqQhSZKnwiyc0TOl6hfYWdqPQC2ivIUB" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-pink-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Liners</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Daily Protection</h3>
+						<p class="text-sm text-gray-600 mt-1">Comfort &amp; Discretion</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Toilet Paper"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3ZCJIBAoU9Rya4IeXoJfVRCqIbU-tPWUw_hHpOnwVZ8b9ONpDfB40n_TJZw05lCORidJHaLJ0zs3nMl7nPrzWcMUQMQercsTP-4feGmyLJscv81SgwYgr4rDzkeFu6jal1zsOn1SVPTlc1zcJNil3ZDjjnHNztBoKdd_W9kdd_BUthO69JeO6YcR1OULWpd8WJ2UtjDt5Wgsbp3maZZpbMxG6Y0RuMPo8SXfLTP-6SIkwnEt4YjHvBc-69zSrQ7NvVjXVKzAaxD7O" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-cyan-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Toilet
+							Paper</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Ultra Soft</h3>
+						<p class="text-sm text-gray-600 mt-1">3-Ply Comfort</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Changing Mats"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1yFdstllTp8uhrvlwdipo2KDkOQsOdOUbTE0ID1hgaT3YyhS-Sy9ttitfNZrXXXIwP8i8uJ7a1wxKgjMYMQYgU07b2o0Qi11bddOVIMgG5htHd3b_CFit9VLbxIFFDeErGbvi54sgaRIH4Jku5Xe-sJAtph7gwGhAQ1Bz3NIxYXoew9NDZu0WDQy5Ws0YXl9qZWLXc-SD8HZtYsHNhFTKetDtlAbEsdP7GPV4z9_rsJdaRkYpgl41LFagSlKBjy1KaT7ILqYk4Tr9" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-green-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Changing
+							Mats</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">On-the-Go</h3>
+						<p class="text-sm text-gray-600 mt-1">Disposable &amp; Hygienic</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Cotton Swabs"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK7GW5U4BWhidXr6-p4gCWO4ap1PAjDwuRn6za6E6iqiRJt4O0GWRFW6yznzTzQLmO0wKuhsgDD3IQoLDmTRPCjrnAhLkZNwiQtSxdXc_3ZIzVP-aiIHfK4VQLh4qD7jUpkUvOwyB7Ox56MYm0SzO0OjB3tPPvJk9JVrXZAohQhYf9zZSU_SWWGaEa7S0OgDFXXoLFnmZVi-jtM5aEQSI3yvLziTfoiF_MeYrpSmUVopj69dxORxwWvUOV3Dm_Ey3Shk_ZpGHmnyRY" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-blue-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Cotton
+							Swabs</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Baby Safe</h3>
+						<p class="text-sm text-gray-600 mt-1">100% Pure Cotton</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Household Chemicals"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAZLLIKmGd8O3KN6-qo8yaSRErk4O0bleQnMfvwTDSFughKvZIQjkyR7P_sUFtMzbzxGsd0Fg8EX5-t0yOUeXh7AHa6OB3scBwkVgwIS1rn1Jea-MYJ5WcjvW4SwEzNEstKDj9Aty2vb8GqPmkqd9dUeufs_RDGveUU-XPf8MGO0qmBWBI2IaSHJlqGRUGaQexa2WVHurmy93f67e2M0s_j-rd7ut-cnc5_rLqEmgNHS-7P3WURlwX0FyrwPZDqtbiED_mYurRQNu4" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-purple-50 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Cleaners</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Gentle Cleaners</h3>
+						<p class="text-sm text-gray-600 mt-1">Baby-Safe Formula</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Adult Diapers"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuClAiMzFDJBDR-BFpfxYN9p613hYKgdH28UBk55YC4kawd5tvmPw1TaSgEgnDKBgDHCL6yW2hGH3vEnM8Tsp-B0zSEEkn2Ev3NbTFKRo7AynJfj_syKAtyKvjd33ibL9n9r72AevomTpg_jqeCXgCZn6kG1_h90bugsav8s-aorZvSh3GE1ePYp79RCJ6dVegX9J_-FZQiZ7CMiWF0ryL3tPU7luwtvkMdyWBF9hhGzd-ItrLpN_nGycsaR5Az0d5JsjmNwUwuxbFFu" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-gray-100 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Adult
+							Diapers</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Maximum Absorbency</h3>
+						<p class="text-sm text-gray-600 mt-1">All-Day Comfort</p>
+					</div>
+				</div>
+				<div class="card group relative overflow-hidden bg-white flex">
+					<div class="w-2/3 h-full relative">
+						<img alt="Wet &amp; Dry Wipes"
+							class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_oJWhtN5QRDyBEYzV9YJHFLdX3k60-U2557Bwa3E5oY5k4gV9fjA3e07d1Ad4moll6x_STYhgDOfjmbMlgsuvPJp1R0FSYLaVp0fLH4lRnkGzyTAIe3xKcQ9rsHFrpBUAv8MwpMhLCFEg7sG6E9rFhL0Xw3lL-b7Any706G19sMwgnJbJoUr99Shyq5ykaAvG98hXRL8RH5DtK8FFy7IVlsu2Z-MZ3GW_uQpmB2iM6nBgwoe8TjlOVGpRbtsBwI5BbmG14SxtLxLA" />
+						<div class="absolute inset-0 bg-black/10"></div>
+					</div>
+					<div class="w-1/3 h-full relative bg-blue-100 flex flex-col justify-center p-4">
+						<span
+							class="absolute top-4 right-4 bg-[var(--badge-bg)] text-white text-xs font-bold uppercase px-3 py-1.5 rounded-full">Wipes</span>
+						<h3 class="text-lg font-bold text-gray-800 mt-10">Sensitive Skin</h3>
+						<p class="text-sm text-gray-600 mt-1">Hypoallergenic</p>
+					</div>
+				</div>
+			</div>
+		</main>
+	</div>
+</body>
+
+</html>

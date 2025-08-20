@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<link href="https://fonts.googleapis.com" rel="preconnect" />
+	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+		rel="stylesheet" />
+	<title>CleanHome Partners</title>
+	<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<style type="text/tailwindcss">
+		:root {
+        --brand-primary: #1f1f7a;
+        --brand-secondary: #5e3a73;
+        --text-primary: #101019;
+        --text-secondary: #57578e;
+        --surface-primary: #ffffff;
+        --surface-secondary: #f9f9fb;
+        --surface-tertiary: #e9e9f1;
+        --border-primary: #e9e9f1;
+        --border-secondary: #d3d3e4;
+      }
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      .header-gradient {
+        background: linear-gradient(90deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+      }
+    </style>
+</head>
+
+<body class="bg-[var(--surface-secondary)] text-[var(--text-primary)]">
+	<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+		<header class="header-gradient text-white shadow-md">
+			<div class="container mx-auto px-6 py-4">
+				<div class="flex items-center justify-between">
+					<div class="flex items-center gap-3">
+						<div class="size-8 text-white">
+							<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M13.8261 17.4264C16.7203 18.1174 20.2244 18.5217 24 18.5217C27.7756 18.5217 31.2797 18.1174 34.1739 17.4264C36.9144 16.7722 39.9967 15.2331 41.3563 14.1648L24.8486 40.6391C24.4571 41.267 23.5429 41.267 23.1514 40.6391L6.64374 14.1648C8.00331 15.2331 11.0856 16.7722 13.8261 17.4264Z"
+									fill="currentColor"></path>
+								<path clip-rule="evenodd"
+									d="M39.998 12.236C39.9944 12.2537 39.9875 12.2845 39.9748 12.3294C39.9436 12.4399 39.8949 12.5741 39.8346 12.7175C39.8168 12.7597 39.7989 12.8007 39.7813 12.8398C38.5103 13.7113 35.9788 14.9393 33.7095 15.4811C30.9875 16.131 27.6413 16.5217 24 16.5217C20.3587 16.5217 17.0125 16.131 14.2905 15.4811C12.0012 14.9346 9.44505 13.6897 8.18538 12.8168C8.17384 12.7925 8.16216 12.767 8.15052 12.7408C8.09919 12.6249 8.05721 12.5114 8.02977 12.411C8.00356 12.3152 8.00039 12.2667 8.00004 12.2612C8.00004 12.261 8 12.2607 8.00004 12.2612C8.00004 12.2359 8.0104 11.9233 8.68485 11.3686C9.34546 10.8254 10.4222 10.2469 11.9291 9.72276C14.9242 8.68098 19.1919 8 24 8C28.8081 8 33.0758 8.68098 36.0709 9.72276C37.5778 10.2469 38.6545 10.8254 39.3151 11.3686C39.9006 11.8501 39.9857 12.1489 39.998 12.236ZM4.95178 15.2312L21.4543 41.6973C22.6288 43.5809 25.3712 43.5809 26.5457 41.6973L43.0534 15.223C43.0709 15.1948 43.0878 15.1662 43.104 15.1371L41.3563 14.1648C43.104 15.1371 43.1038 15.1374 43.104 15.1371L43.1051 15.135L43.1065 15.1325L43.1101 15.1261L43.1199 15.1082C43.1276 15.094 43.1377 15.0754 43.1497 15.0527C43.1738 15.0075 43.2062 14.9455 43.244 14.8701C43.319 14.7208 43.4196 14.511 43.5217 14.2683C43.6901 13.8679 44 13.0689 44 12.2609C44 10.5573 43.003 9.22254 41.8558 8.2791C40.6947 7.32427 39.1354 6.55361 37.385 5.94477C33.8654 4.72057 29.133 4 24 4C18.867 4 14.1346 4.72057 10.615 5.94478C8.86463 6.55361 7.30529 7.32428 6.14419 8.27911C4.99695 9.22255 3.99999 10.5573 3.99999 12.2609C3.99999 13.1275 4.29264 13.9078 4.49321 14.3607C4.60375 14.6102 4.71348 14.8196 4.79687 14.9689C4.83898 15.0444 4.87547 15.1065 4.9035 15.1529C4.91754 15.1762 4.92954 15.1957 4.93916 15.2111L4.94662 15.223L4.95178 15.2312ZM35.9868 18.996L24 38.22L12.0131 18.996C12.4661 19.1391 12.9179 19.2658 13.3617 19.3718C16.4281 20.1039 20.0901 20.5217 24 20.5217C27.9099 20.5217 31.5719 20.1039 34.6383 19.3718C35.082 19.2658 35.5339 19.1391 35.9868 18.996Z"
+									fill="currentColor" fill-rule="evenodd"></path>
+							</svg>
+						</div>
+						<h1 class="text-xl font-bold tracking-tight">CleanHome</h1>
+					</div>
+					<nav class="hidden items-center gap-8 md:flex">
+						<a class="text-sm font-medium hover:text-white/80" href="#">Products</a>
+						<a class="text-sm font-medium hover:text-white/80" href="#">About Us</a>
+						<a class="text-sm font-bold text-white underline underline-offset-4" href="#">Cooperation</a>
+					</nav>
+					<div class="flex items-center gap-4">
+						<button
+							class="flex items-center justify-center rounded-lg bg-white/20 p-2 text-white transition-colors hover:bg-white/30">
+							<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24ZM101.63,168h52.74C149,186.34,140,202.87,128,215.89,116,202.87,107,186.34,101.63,168ZM98,152a145.72,145.72,0,0,1,0-48h60a145.72,145.72,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.79a161.79,161.79,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154.37,88H101.63C107,69.66,116,53.13,128,40.11,140,53.13,149,69.66,154.37,88Zm19.84,16h38.46a88.15,88.15,0,0,1,0,48H174.21a161.79,161.79,0,0,0,0-48Zm32.16-16H170.94a142.39,142.39,0,0,0-20.26-45A88.37,88.37,0,0,1,206.37,88ZM105.32,43A142.39,142.39,0,0,0,85.06,88H49.63A88.37,88.37,0,0,1,105.32,43ZM49.63,168H85.06a142.39,142.39,0,0,0,20.26,45A88.37,88.37,0,0,1,49.63,168Zm101.05,45a142.39,142.39,0,0,0,20.26-45h35.43A88.37,88.37,0,0,1,150.68,213Z">
+								</path>
+							</svg>
+						</button>
+						<div class="aspect-square size-10 rounded-full bg-cover bg-center"
+							style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUxoW4e65N3KeRJ6yjcT1wkJ1wue5w_oGJRbLkus5a7jmG4SoW-TxHx-3aTEi-PiW5nbaNg2IgvSWW9abWYUMA58_XjHStXaG3Vjyvxi0QwwpcnUToRtx8sXXhoSA3wE0PPk9E6keKK1LAW6iUd7mUsvsQIDeVFvpCrPHHKjAKsENtnmY6Wwnk8tGCtVBwHjJaHRBtf9Se3Fb0qw4LfaShd1B5bvc6KebNby70Gi68nP_Z0vN3be1WIMXteqcwqhRGz_mtlxzUViB0");'>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main class="container mx-auto flex-1 px-6 py-10">
+			<div class="mx-auto max-w-7xl">
+				<h2 class="text-4xl font-bold tracking-tight text-[var(--text-primary)]">Our Partners</h2>
+				<p class="mt-2 text-lg text-[var(--text-secondary)]">We are proud to collaborate with a wide network of
+					retailers across Russia.</p>
+				<div class="mt-8 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+					<div class="relative flex-1">
+						<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
+							<svg class="text-[var(--text-secondary)]" fill="currentColor" height="20px"
+								viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
+								</path>
+							</svg>
+						</div>
+						<input
+							class="w-full rounded-lg border-[var(--border-secondary)] bg-[var(--surface-primary)] py-3 pl-12 pr-4 text-base placeholder:text-[var(--text-secondary)] focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)]"
+							placeholder="Search for a partner..." type="search" />
+					</div>
+					<div class="flex gap-2">
+						<select
+							class="rounded-lg border-[var(--border-secondary)] bg-[var(--surface-primary)] text-base focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)]">
+							<option>All Cities</option>
+							<option>Moscow</option>
+							<option>St. Petersburg</option>
+						</select>
+						<select
+							class="rounded-lg border-[var(--border-secondary)] bg-[var(--surface-primary)] text-base focus:border-[var(--brand-primary)] focus:ring-[var(--brand-primary)]">
+							<option>All Partner Types</option>
+							<option>Retail Chains</option>
+							<option>Specialty Stores</option>
+							<option>Local Partners</option>
+						</select>
+					</div>
+				</div>
+				<div class="mt-10 space-y-12">
+					<section>
+						<div class="flex items-baseline justify-between border-b border-[var(--border-secondary)] pb-2">
+							<h3 class="text-2xl font-bold text-[var(--text-primary)]">Moscow</h3>
+							<span class="text-sm font-medium text-[var(--text-secondary)]">15 Partners</span>
+						</div>
+						<div class="mt-6 space-y-8">
+							<div>
+								<h4 class="text-lg font-semibold text-[var(--text-primary)]">Retail Chains</h4>
+								<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhxWmcDp_dXLiySzEbkI0KazW14nHoAqa_WcYZUwI7JTp_ACXwfiWXeqP10fRjFkDh2s-E17OdkhXVrYE7tGJmbCt-sV-4BSryZl2JTRgSU0XnYSTkfjX4abR7sfSWEEsPh-MMbNNOj0ZE-tMWV_LIik6uy07EmW4zax87Ycqj0znwDlrvCmTAUJmNxSYqpkD2deU7-rZQlD45stpbox_xrj887rOqu2Z0ITOCCNhbpcwbN6U2zBoz2XVl3N4RtboG5tQLJX-Qelas");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC5q2PmpH0p_U23SuQCyD5Q4L9Lxgs9_MsJ360mThQk-AygMYH33BtBHAFUZ81DiEANmEgz9OWZHRYsL7D-jsNRkVvBCRnlKUTXvBZQsAS0O70QA1ReBOYi85avYV_Vy6s_WDmoEQ_6zCLxA2_-ER7e1UEqOCd37Vxaih8-cd-AwTBbzkLJCvyQmKFdVARsyFoG-FHMPTLyZCIH0_pjNy7eE0nGhyFTnKdqm11bCkOOn45HTLvnt3NbWXqd2rezkfkI89IVULdz3hQh");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6qUKOl_0wJbPkHBqt5uOtVK_fE-kHKmG5Su3jHeLHFjxCZqAhUDFtfF7jU_ZeQL06nYPm1Dh7ymvwD0zCxn18b1DeTyMCRmVdQie4szrl6pYNew9foVtnpnnQuGnZtkZCNteTAKnwk3yiz0auqrJhPFAfYWa-krpoUAFC1SRo3ZwjNvm3W8pJI6Xp4X3uMdYj84OqUurMKZmVRAwSF0aOAp580RZqYdJsrixQ04Cy-UtsUuq2hp_BoSGdmZC6bkp6s5zIk3pMlmWI");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2AxJzBlRPaZQsvFzifXJNvRnUPer-3WG_cTmN_GGkjj49QFwu6mh2v7TQT-jmVE_g8fIewOWAIzYwjzfb7z8U04WBFV9qxUJgiMmZa8lUG5KIeuGtdretqAsJmFsVPbA3xULjTLN5GWIKaLaBng9-CGkp8zraCSnMdMvSiifPL_Fq9lntU_0qWR3RnX2P7gYxQCeNK_xQ7lUx3ZUxcX9lMvAP01Evh6wdfdkhJlOX18jqV7GGJKQF_iNfqBWIMrg0ga8nIHhf3V_8");'>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div>
+								<h4 class="text-lg font-semibold text-[var(--text-primary)]">Specialty Stores</h4>
+								<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRa-8y_FjCmSSBeg9dIXHlX8AyEsV2lSudUq-ztI2vy3iIcsZddyIj2moSrXNtq0sChZKDyia29GwF3Iv4jp0eEU-K9xA7oQJiibji5I3hfl0Bz9Te1gNtfAj1L_1V5j1sVs7iGeJENfeasRwcRTT8lyNrRTRxyQ1ku9zs6an_1ZkoProD3TaaOTAB1dGerna2Dt5tIffVISXISxC0rXfdwvKeNrteVhEj2CZ0p9JzMoS3uxo3B_ZiEZQkE5vLl33-JULsYs0-I2E5");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCNMksSKo6u5GSuRy-SsqC3UyOD5kH3LzVkXPuxyVXuaVKEw6VlmC87GeY61ri2WIvadY2PSv1PI_z0N2xeVFiuYJK-7onzhYAHosYUVe4OSCMOnNghAaAyT17OgM3fmfTEW-9Rz0N2oBZTl_fJCOPi6osWLMS7qr3cNQOB87IDAf5DebxU3mYem1j7a10xEhMkJpBAWMQ6fdoyxMo2OKZqteIX0Pos5a4J-AQHvpQ2hkEsApsMMAkXsA-5oZcYS3g5aEG1CNGs5YA");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDa7N6EQeneEe-rhv4xqWS3Istfr3AA3BoxsN6LRrBINh72VE1Er4RskVi83jGxKwMTtN9e0Oi-8MBj69iGY8WImJwxtzVo5LRiitW7u43quYO5IICD_7Bwy9Jw9r-Y29CO9NQtwaVZh1zQcACOV945uXHf9aW3jE8t8nsXpNN21Fn9Og-7tBsoMJFl0sJJuJeEUxUcFJhI-PusDOSBholxUZ9ECK2ac9O0Q6m2EE-UJGbAjjR1rQ0Bju6hhXbacMsf1_xoiHQlBa_h");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9rp0SWcVRBWkDjMyzA2_Qwr9tjpPR4oowu3CEKMLOdyZwm_oTAZ3Lx0IQ_BLX7K4kfpOLnMG7FH73jZ0hpVk5MrnuFgz6_6uE1g8i0xGPFbVZKxffvyvfpQFMzKZjHhj2I11aiVYyGTVT2D9WMc8wBku-XhrywWD0eIkIfg1eIl2LawDPUL-M3goBCJxix0VXBILW2OxSl5G99ykBIDlxZZWmiPKzbOsvN1yoL1a2UMElN8qibmjL_uVPPbSzKmZo29JuKEglXMyW");'>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div>
+								<h4 class="text-lg font-semibold text-[var(--text-primary)]">Local Partners</h4>
+								<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvIZXI3fkFmo1yjiR0gx6Rel5wyGs-wGZVTGoIBfhie9UO39_5jwhqUTLPewvW-slzfmSx6L94BO2bWA0wClZoGdc2GphN148QqdWT2sg-tXW0tigUQcDoclGcnBCFiHes7F3i0mSeHBD7KeDr4FLvog4aRc6SRja1iBbwka1aiiCYmVT1d5DrRpAwy7o3QfCFQA63P32UFzGjet9-Piq1har7avoMncWqHIt5IghDpeNz8X5-FVYkW-ToeJtZIRygNAawL2VHHQa6");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAVtb-FaVgRTeOrX-O0dXmW91tAOnJki1kf7XI6T4mNpRbnMb4YwqzbRupPav4D1NVKSciRM14ypGZuNT7_ROgnA_rATRo5ntwRPOAfXnNx65aEnrd7oS3vEZemT21-GTnA0i5w3q6myae6CwpiK0luUa-K2CgR35-KWEez9-DMZlwsuV_TjbdpLkXA-ql8_QM4JsGHTtlU1kLNIwyUyDVp9IJyxig2aDvxu5Ks0TD-GnQuQ2V9XK347XrjAYoAmVsYaD_6FfM9NRVK");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDCFVxBGZ-ayneP3zYI1t0uyJlVQODgjq60UN2vsDjiOEed0N-MqwejmV8MjhqRwjBmmbXQm0JtHN788A1fsHTWEmPqyyD_3y2zNygut7R_SC6B3wS73eSjauczP8d5mf7CWAMDBX27Cs4UMuaKi32-sMcw2pM-242YpPlBNO4ovprOsbXfPrAQ8wDlZcSrfMK5ekFEO3Q-euGkpCOgJfoEBbZuriIUOXAxSTI9SE1H4IivbjRQGcGTbvHnl0FtwDAt6Ytg3ZNp0gNi");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDTuxxFHri7ix42jR0Os8WnUwH0kQhHbFoQcycQKeJELYdCIdCX_pGNdACWJFhcvBQl9UAx1R7xoozd_8f43xXDukrbk16y35Evb9cwfGL4-60CcIIlAs6wHkV3SYpv2DMqMOEpZ8RmUjwrsdmOZvNLvhW05nUDGT8Up0lmKnFB6ETZQlJRs39FHR6I4IBwjwDE4dHJK_cymHZMYr-IWnldHezdVxtA50zqp1FTrJeuBRuCuYXpU-EzLZ2nemob12pOskxKlikhLJ3");'>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section>
+						<div class="flex items-baseline justify-between border-b border-[var(--border-secondary)] pb-2">
+							<h3 class="text-2xl font-bold text-[var(--text-primary)]">St. Petersburg</h3>
+							<span class="text-sm font-medium text-[var(--text-secondary)]">12 Partners</span>
+						</div>
+						<div class="mt-6 space-y-8">
+							<div>
+								<h4 class="text-lg font-semibold text-[var(--text-primary)]">Retail Chains</h4>
+								<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0bVqrx17M2yaiKOZKSJJgVvnOW13XHIkwLtvtQ3_38CdzU5Ynd8Xqs3UGwXEBCc7LW8OY0x0TkN5_l1WzE-xdBpy-yNkSNHUT79_WHgW7orc7S2ANG-iQcNYPtnN2qIt_Va99uBtnzEiq-OqAnQ5_cTTOgPbxq0NkkSHm1NlmJhTm-RjjQ6RCP9DQ-6Fg1XNj3RlMkov-9jPQeTencKzMbkWZCST-4mdmvhrki1OPHQVE8g5vvFRPF34SYqQjqbbz0Opoua18TgUJ");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZQHxefdsV0u3Ha0R4dNw_vvhvl0WzI398_PovR-wEuhZ7InxMige8iPSMcxNA1w_uhJY63ONFGpB9L2wLztlIrxSs-5UHp1KIRx1fnHgjip0uZ_Xq3xOuTomXeunJQELkrjbgEDagxidDfUXYsR3nuOqseV7PoGxIdhLBaIbhmVbF53jMopiSpGF6Vvsw36cHfruPJE-aFeojkqVf2i9c5xomDUUIy4cWHQxvZRTntVvM2dMqd6Bp6yBliRYQiaiU8MDhfsxct63j");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAVtCtAd9CVYR0FzDRJ_QfLlRBM2dGtdWefhzzMXVqC6L-Fki3J2mQ-KgTHCYoT9DhK0BZuT2Ez_Gh2SHft3EDuCBW6ApzrLKG1HgveETI3eFqCRjDm-UDuZwE-SHe_4naGKriQEx_dH2nUeVbrE2MSbvJLD4d0B4A9kyfWEFalRjSAX_XKGtj0lRd7saQ4uG35DTsjkHk0fRqhMVyJGWQwfgpVzq9Uzsh06cn1JiktflUi60P6OhM8sHwwduH6IbQB8UtWc1UPQ4QB");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA00dRBpYTq9i5KGVbbSp_stjFNOe8cV2YFEQA8MwOJgQqUJKRiriT3h_XQWReSFGyAn5tjJ-EUQo7A6WZMxXDhnxCcgesTgzoy8lZ7AbDrKzIAp50FDCOr7n6YyZdSjZjweC-cOiSwKQiilhJrpI92T6JvFXi2md57txTMwnqhhH6nNBVBsLFPAv5ejAYTV7YuYdDRKgcb_yhUrjxyayWiFAENdTpfcl7Rfd_3Xtw-GrE9_LegeOnlRfJC7m1uxbapcdgNUChO7AJS");'>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div>
+								<h4 class="text-lg font-semibold text-[var(--text-primary)]">Specialty Stores</h4>
+								<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRJrLymiUY3jA2QoW7hwwXb_xyKESEcMSJcZa3_zHqFvyAuLQZ0ST95E4JLd1v4VlyEQ_gUVC8A7hjXAy5mwKKZUfkEcFQN0gGt8gwbvYsVLUX6lBkz-Gok4hb67GOhJHY0QdvPGFCvVwsI07mve2A8pMFBMuLd4EddJndaXymvka5Ewi-SMynaPITQUjC5gd_3C6e-uS1zAIV-NeIVgyROA38rQvDbMdnwbVKZ5XWh39SaaTL2fxLippc4_vljBO7PT5aGdCq1P9q");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnDXG5zoLqqfu0MURWAuPT2hWmmzf3iUKc3PmmU7zUBCdoZ6xmz7zn-y1jUcV3pZ3gP5LtHi_sDPcSCE9fZmFxKHt45fRFHEDpPPrck7emEveU1pUT45q-pifTwqq2J4i7a9mBv0OJYbTvJk6xXBv0nWX-AhxsRdC-Oq86txKNQ5i8_XDIFdoUeObI__j7issMFeMxOBsAqeB4mTDEPzum5yo8_kYPxP1FbKoLp88sFdE7V1qT7slyFglcXmHkM-0fBGj0gnTk5eH1");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBTrQiaKQGFvjT96NSSZcp8PXfn6vpxCJtIyDk8JT4Kgh_-g22CuVaVnuuOdCimjXwJeUvWvB_L14qYqZdJeTwUz_Isg0TfjFz2bcJeyk-jdvZeadfXcUegHx8UqKRA61L6g51NcXHhVvZxpPmhH6mis-LGJAQvlUYqYvp-Nk3ZJIu7fkG0Hh2wOI5ZFTW085J5jak7dF2wYOaLEXrbzZeQ6JJBiGz43EZLN0PeFGGwWPot7munu_omOyPvx32Fdgohjbs_rqwMCNZN");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqPdEPF1Mscl42AQ0UV56mEkk5g4GEHWWeT_lQYJlqMX8L8S6e9-qclMbIK4fA5rkqvP9tsEpT2WaC9TAKUG5QktNiUwzZM_YiC6QdFwQN_8ZWl_pZxi4lylJupYPyhEtKOX_VwDM04seGXPPG-YjwsucC3O-Un3zUJsW1Xj5643OnZSoeKG8c5TaFYeWyE9Mc53ZaSWBtNMYF9mHBBGsJEQeso23E0-hIlbvzy542JJMeZyNX5_5mntlwcnSNRQnzvuU1W6gOWjf7");'>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div>
+								<h4 class="text-lg font-semibold text-[var(--text-primary)]">Local Partners</h4>
+								<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAuxFeMsvTDYPpSFq5hK-NEukToISS_JfJr6yRqLH9cv_szoNv9crTET70j0EJ0jx2AFxKjLD74UkHHSemw4qZDxcQl1XEdcnVNNP2GKlFbRCB-N6sTOrbAIBNb5Hl2h6LEXWCXSCujh7d2T7_qy9CxbWgK0jt1SZxNu9bT9XKY01zHLw9ZYDhV5wwKAGX22fNtS1sG6rtkHVu_l4xqiGzz8kNmwophQrazI0qppRJ1E17wsZikWUMGyt6_AFf0vWLBPAZ3hmOCdoC1");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiD5F7Hw22N383TTRhamWjIMn9I9vrXURThukQYADTJ_hvirIH34dxdi4XzNtFd6dwjr-SG4Y0XtNbY8zV_Z5TF2BLbMICzfg3E3H6UBIH1Puhgt3e6K0mE9uTFiwfWzhO4Kc5ZJNhtebQGThTLlkS220StNI6jhN30MFAfuI6gp1h0WlKNsCrLII2wGO5oX_AND2aQyHFXpyek4d3qy42IqHDBv3S0qRq-TgKvBME1BCjfJsy329RjAp2wJScHbuQxfh6Xc6A-Gya");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDTh7rrGQwB-rxYu4DLC8XIpPLCkKLRyudWyLzIwYnH1d1WWBWd5vmXvZbGsBsZB_ibaMQJVm-3ge9PeE5yI8wPKYx0u20XO5c1a6AqbqcmSnO5HEQSSViBpxvnmB0mWwxhv_Mn0Lg-1gz-l04sIQGmzfTbvf59moWcQ3f2mV1bklt2BEW1TmM1LHQTMYPErHfsiZVxRnJjnYuacczRXebh-8OCf4Cmhd5LfXqs-5cDdm74pDOVcqyA1EL86xBTR644546MSiH9Lyfh");'>
+											</div>
+										</div>
+									</div>
+									<div
+										class="group overflow-hidden rounded-lg bg-white shadow-sm transition-shadow hover:shadow-lg">
+										<div class="flex items-center p-4">
+											<div class="aspect-video w-full flex-shrink-0 bg-contain bg-center bg-no-repeat"
+												style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDmmwOJgONcO3pmSnathbKxYzo2jD2mNSWG2eXeChuTN2rSoq6iuZOcv-Q7_CDcr4FqWYdikpBuyIW8WlQhDrfwAy3RjbXBs-Q7hFoHm8YiU1xaRK2jG7eIOWrJQOKZFug2qfLMcKcYqmP9VTZ74Vlypx4FWYIb-YmWWDFagu0j4meFpKluLcsxV2pZSREsx7KSF24HBmKbGyAK5A5SgHr_bqEQ34ddvkjUtudCkJpqLJ-5Fd3VDpxc95xmzILqvWzNH3qUZFJkONlA");'>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+			</div>
+		</main>
+		<footer class="bg-gray-100 py-6">
+			<div class="container mx-auto text-center text-sm text-gray-500">
+				<p>© 2024 CleanHome. All Rights Reserved.</p>
+			</div>
+		</footer>
+	</div>
+</body>
+
+</html>

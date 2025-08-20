@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="utf-8" />
+	<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+	<link as="style"
+		href="https://fonts.googleapis.com/css2?display=swap&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900"
+		onload="this.rel='stylesheet'" rel="stylesheet" />
+	<title>Контакты - YOKOSUN</title>
+	<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<style type="text/tailwindcss">
+		:root {
+        --header-gradient-start: #3B4CCA;
+        --header-gradient-end: #6366F1;
+        --title-color: #1a1a72;
+        --text-gray: #666666;
+        --link-blue: #3B82F6;
+        --white: #FFFFFF;
+        --background-white: #FFFFFF;
+      }
+    </style>
+</head>
+
+<body style='font-family: "Public Sans", sans-serif;'>
+	<div class="relative flex min-h-screen flex-col bg-[var(--background-white)] overflow-x-hidden">
+		<header
+			class="bg-gradient-to-r from-[var(--header-gradient-start)] to-[var(--header-gradient-end)] text-white shadow-md">
+			<div class="container mx-auto flex items-center justify-between px-6 py-4">
+				<div class="flex items-center gap-2">
+					<h1 class="text-2xl font-bold tracking-wider">
+						YOKOSUN<span class="text-red-500">.</span>
+					</h1>
+				</div>
+				<nav class="hidden items-center gap-6 md:flex">
+					<a class="text-sm font-medium transition-colors hover:text-gray-200" href="#">О компании</a>
+					<a class="text-sm font-medium transition-colors hover:text-gray-200" href="#">Продукция</a>
+					<a class="text-sm font-medium transition-colors hover:text-gray-200" href="#">Где купить</a>
+					<a class="text-sm font-medium transition-colors hover:text-gray-200" href="#">Новости</a>
+					<a class="rounded-md bg-white/20 px-3 py-1.5 text-sm font-semibold" href="#">Контакты</a>
+				</nav>
+				<div class="flex items-center gap-4">
+					<a class="transition-transform hover:scale-110" href="#">
+						<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+							xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z">
+							</path>
+						</svg>
+					</a>
+					<a class="transition-transform hover:scale-110" href="#">
+						<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+							xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M236.88,26.19a9,9,0,0,0-9.16-1.57L25.06,103.93a14.22,14.22,0,0,0,2.43,27.21L80,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L173,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L239.77,35A9,9,0,0,0,236.88,26.19Zm-61.14,36L86.15,126.35l-49.6-9.73ZM96,200V152.52l24.79,21.74Zm87.53,8L100.85,135.5l119-85.29Z">
+							</path>
+						</svg>
+					</a>
+					<a class="transition-transform hover:scale-110" href="#">
+						<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+							xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M208,24H48A24,24,0,0,0,24,48V208a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V48A24,24,0,0,0,208,24Zm-33.47,119.26a8,8,0,0,1-1.28,11.23l-32,24a8,8,0,0,1-12.44-6.42V136.9c-16.71-3.32-28.53,6-32.95,11.38a8,8,0,0,1-12.63-5.32c-3.13-17.37,2.21-39,26.79-50.84,10-4.83,16.51-6.62,28.79-6.62v-24.2a8,8,0,0,1,12.44-6.42l32,24A8,8,0,0,1,174.53,143.26Z">
+							</path>
+						</svg>
+					</a>
+					<a class="transition-transform hover:scale-110" href="#">
+						<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+							xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M152,120H136V56h8a32,32,0,0,1,32,32,8,8,0,0,0,16,0,48.05,48.05,0,0,0-48-48h-8V24a8,8,0,0,0-16,0V40h-8a48,48,0,0,0,0,96h8v64H104a32,32,0,0,1-32-32,8,8,0,0,0-16,0,48.05,48.05,0,0,0,48,48h16v16a8,8,0,0,0,16,0V216h16a48,48,0,0,0,0-96Zm-40,0a32,32,0,0,1,0-64h8v64Zm40,80H136V136h16a32,32,0,0,1,0,64Z">
+							</path>
+						</svg>
+					</a>
+					<div class="ml-4 border-l border-white/30 pl-4">
+						<select
+							class="w-22 appearance-none border-none bg-transparent text-sm font-medium focus:outline-none focus:ring-0">
+							<option>RU</option>
+							<option>EN</option>
+						</select>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main class="flex-1">
+			<div class="container mx-auto px-6 py-12 lg:py-24">
+				<h1 class="text-4xl font-bold text-[var(--title-color)] md:text-5xl lg:text-6xl">Контакты</h1>
+				<div class="mt-12 grid gap-10 md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+					<div class="rounded-lg border border-gray-200 bg-white p-6 shadow-sm">
+						<h3 class="text-2xl font-bold text-[var(--title-color)]">Москва</h3>
+						<div class="mt-4 space-y-3 text-sm">
+							<p class="text-[var(--text-gray)]">123456, г. Москва, ул. Ленина, д. 1</p>
+							<p>
+								<strong class="text-[var(--title-color)]">Телефон:</strong>
+								<a class="text-[var(--link-blue)] hover:underline" href="tel:+74951234567">+7 (495)
+									123-45-67</a>
+							</p>
+							<p>
+								<strong class="text-[var(--title-color)]">Email:</strong>
+								<a class="text-[var(--link-blue)] hover:underline"
+									href="mailto:moscow@yokosun.ru">moscow@yokosun.ru</a>
+							</p>
+						</div>
+					</div>
+					<div class="rounded-lg border border-gray-200 bg-white p-6 shadow-sm">
+						<h3 class="text-2xl font-bold text-[var(--title-color)]">Новосибирск</h3>
+						<div class="mt-4 space-y-3 text-sm">
+							<p class="text-[var(--text-gray)]">654321, г. Новосибирск, ул. Мира, д. 10</p>
+							<p>
+								<strong class="text-[var(--title-color)]">Телефон:</strong>
+								<a class="text-[var(--link-blue)] hover:underline" href="tel:+73837654321">+7 (383)
+									765-43-21</a>
+							</p>
+							<p>
+								<strong class="text-[var(--title-color)]">Email:</strong>
+								<a class="text-[var(--link-blue)] hover:underline"
+									href="mailto:novosibirsk@yokosun.ru">novosibirsk@yokosun.ru</a>
+							</p>
+						</div>
+					</div>
+					<div class="rounded-lg border border-gray-200 bg-white p-6 shadow-sm">
+						<h3 class="text-2xl font-bold text-[var(--title-color)]">Хабаровск</h3>
+						<div class="mt-4 space-y-3 text-sm">
+							<p class="text-[var(--text-gray)]">987654, г. Хабаровск, ул. Пушкина, д. 5</p>
+							<p>
+								<strong class="text-[var(--title-color)]">Телефон:</strong>
+								<a class="text-[var(--link-blue)] hover:underline" href="tel:+74212987654">+7 (4212)
+									987-654</a>
+							</p>
+							<p>
+								<strong class="text-[var(--title-color)]">Email:</strong>
+								<a class="text-[var(--link-blue)] hover:underline"
+									href="mailto:khabarovsk@yokosun.ru">khabarovsk@yokosun.ru</a>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer class="bg-gray-50">
+			<div class="container mx-auto px-6 py-8">
+				<div class="grid gap-8 md:grid-cols-3">
+					<div class="flex flex-col items-center md:items-start">
+						<h2 class="text-lg font-bold text-[var(--title-color)]">YOKOSUN.</h2>
+						<p class="mt-2 text-sm text-gray-500">Забота о гигиене вашей семьи.</p>
+					</div>
+					<div class="flex flex-col items-center text-sm md:items-start">
+						<h4 class="font-semibold text-gray-700">Навигация</h4>
+						<a class="mt-2 text-gray-500 hover:text-[var(--link-blue)]" href="#">О компании</a>
+						<a class="mt-2 text-gray-500 hover:text-[var(--link-blue)]" href="#">Продукция</a>
+						<a class="mt-2 text-gray-500 hover:text-[var(--link-blue)]" href="#">Где купить</a>
+					</div>
+					<div class="flex flex-col items-center text-sm md:items-start">
+						<h4 class="font-semibold text-gray-700">Поддержка</h4>
+						<p class="mt-2 text-gray-500">support@yokosun.ru</p>
+						<p class="mt-2 text-gray-500">+7 (800) 555-35-35</p>
+					</div>
+				</div>
+				<div class="mt-8 border-t border-gray-200 pt-6">
+					<div class="flex flex-col items-center justify-between gap-4 md:flex-row">
+						<p class="text-sm text-gray-500">© 2023 YOKOSUN. Все права защищены.</p>
+						<div class="flex gap-4">
+							<a class="text-gray-400 hover:text-gray-500" href="#">
+								<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z">
+									</path>
+								</svg>
+							</a>
+							<a class="text-gray-400 hover:text-gray-500" href="#">
+								<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M236.88,26.19a9,9,0,0,0-9.16-1.57L25.06,103.93a14.22,14.22,0,0,0,2.43,27.21L80,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L173,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L239.77,35A9,9,0,0,0,236.88,26.19Zm-61.14,36L86.15,126.35l-49.6-9.73ZM96,200V152.52l24.79,21.74Zm87.53,8L100.85,135.5l119-85.29Z">
+									</path>
+								</svg>
+							</a>
+							<a class="text-gray-400 hover:text-gray-500" href="#">
+								<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+									xmlns="http://www.w3.org/2000/svg">
+									<path
+										d="M208,24H48A24,24,0,0,0,24,48V208a24,24,0,0,0,24,24H208a24,24,0,0,0,24-24V48A24,24,0,0,0,208,24Zm-33.47,119.26a8,8,0,0,1-1.28,11.23l-32,24a8,8,0,0,1-12.44-6.42V136.9c-16.71-3.32-28.53,6-32.95,11.38a8,8,0,0,1-12.63-5.32c-3.13-17.37,2.21-39,26.79-50.84,10-4.83,16.51-6.62,28.79-6.62v-24.2a8,8,0,0,1,12.44-6.42l32,24A8,8,0,0,1,174.53,143.26Z">
+									</path>
+								</svg>
+							</a>
+						</div>
+						<a class="text-sm text-gray-500 hover:text-[var(--link-blue)]" href="#">Политика
+							конфиденциальности</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</div>
+
+</body>
+
+</html>

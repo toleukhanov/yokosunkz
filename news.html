@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<link href="https://fonts.googleapis.com" rel="preconnect" />
+	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&amp;family=Newsreader:opsz,wght@6..72,400;6..72,700&amp;display=swap"
+		rel="stylesheet" />
+	<title>FreshHome News</title>
+	<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<style type="text/tailwindcss">
+		:root {
+      --brand-dark-blue: #1a1a72;
+      --brand-blue: #2563eb;
+      --brand-gray: #666666;
+      --brand-light-gray: #999999;
+      --brand-bg-light: #f8fafc;
+      --brand-white: #ffffff;
+    }
+    body {
+      font-family: 'Noto Sans', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Newsreader', serif;
+    }
+  </style>
+</head>
+
+<body class="bg-[var(--brand-bg-light)]">
+	<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+		<div class="layout-container flex h-full grow flex-col">
+			<header class="bg-[var(--brand-white)] shadow-sm">
+				<div class="container mx-auto flex items-center justify-between whitespace-nowrap px-6 py-4">
+					<div class="flex items-center gap-3 text-[var(--brand-dark-blue)]">
+						<svg class="h-8 w-8 text-[var(--brand-blue)]" fill="currentColor" viewBox="0 0 24 24"
+							xmlns="http://www.w3.org/2000/svg">
+							<path
+								d="M12 2L3 7v10l9 5 9-5V7L12 2zm0 2.33L19.44 8 12 11.67 4.56 8 12 4.33zM5 9.08l7 3.89v7.42l-7-3.89V9.08zm9 0v7.42l7-3.89V9.08l-7 3.89z">
+							</path>
+						</svg>
+						<h1 class="text-2xl font-bold">FreshHome</h1>
+					</div>
+					<nav class="hidden md:flex items-center gap-8 text-[var(--brand-dark-blue)]">
+						<a class="text-sm font-medium hover:text-[var(--brand-blue)] transition-colors"
+							href="#">Products</a>
+						<a class="text-sm font-medium hover:text-[var(--brand-blue)] transition-colors" href="#">About
+							Us</a>
+						<a class="text-sm font-bold text-[var(--brand-blue)]" href="#">News</a>
+						<a class="text-sm font-medium hover:text-[var(--brand-blue)] transition-colors"
+							href="#">Contact</a>
+					</nav>
+					<div class="flex items-center gap-2">
+						<button
+							class="hidden sm:flex items-center justify-center rounded-md h-10 px-4 bg-slate-100 text-[var(--brand-dark-blue)] text-sm font-medium hover:bg-slate-200 transition-colors">
+							<span>Cart</span>
+						</button>
+						<button
+							class="flex items-center justify-center rounded-md h-10 w-10 bg-slate-100 text-[var(--brand-dark-blue)] hover:bg-slate-200 transition-colors">
+							<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
+								</path>
+							</svg>
+						</button>
+						<button
+							class="md:hidden flex items-center justify-center rounded-md h-10 w-10 bg-slate-100 text-[var(--brand-dark-blue)] hover:bg-slate-200 transition-colors">
+							<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+								stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"
+								xmlns="http://www.w3.org/2000/svg">
+								<line x1="3" x2="21" y1="12" y2="12"></line>
+								<line x1="3" x2="21" y1="6" y2="6"></line>
+								<line x1="3" x2="21" y1="18" y2="18"></line>
+							</svg>
+						</button>
+					</div>
+				</div>
+			</header>
+			<main class="container mx-auto px-6 py-8 md:py-12">
+				<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8">
+					<h2 class="text-4xl md:text-5xl font-bold text-[var(--brand-dark-blue)] mb-4 md:mb-0">News</h2>
+					<div class="relative w-full md:w-auto">
+						<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+							<svg class="h-5 w-5 text-[var(--brand-gray)]" fill="currentColor" height="20"
+								viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg">
+								<path
+									d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
+								</path>
+							</svg>
+						</div>
+						<input
+							class="form-input w-full md:w-64 pl-10 pr-4 py-2 rounded-md border-slate-300 focus:ring-[var(--brand-blue)] focus:border-[var(--brand-blue)]"
+							placeholder="Search articles..." type="search" />
+					</div>
+				</div>
+				<div class="flex flex-wrap gap-2 mb-8">
+					<button
+						class="px-4 py-2 text-sm font-medium rounded-full bg-[var(--brand-blue)] text-[var(--brand-white)]">All</button>
+					<button
+						class="px-4 py-2 text-sm font-medium rounded-full bg-[var(--brand-white)] text-[var(--brand-gray)] hover:bg-slate-200 transition-colors">Product
+						News</button>
+					<button
+						class="px-4 py-2 text-sm font-medium rounded-full bg-[var(--brand-white)] text-[var(--brand-gray)] hover:bg-slate-200 transition-colors">CSR</button>
+					<button
+						class="px-4 py-2 text-sm font-medium rounded-full bg-[var(--brand-white)] text-[var(--brand-gray)] hover:bg-slate-200 transition-colors">Events</button>
+					<button
+						class="px-4 py-2 text-sm font-medium rounded-full bg-[var(--brand-white)] text-[var(--brand-gray)] hover:bg-slate-200 transition-colors">Brand
+						Stories</button>
+					<button
+						class="px-4 py-2 text-sm font-medium rounded-full bg-[var(--brand-white)] text-[var(--brand-gray)] hover:bg-slate-200 transition-colors">Promotions</button>
+				</div>
+				<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+					<div
+						class="flex flex-col bg-[var(--brand-white)] rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-xl">
+						<div class="relative">
+							<div class="w-full h-48 bg-center bg-cover"
+								style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABnI-yTEH6GYpWs5snB0jyR_yyFz0O9zxy9cvFd7KFN_MrpxqUjG5tsOn6wqtl_EYNZe3GqyKAZKfiMiGWg5daJMeDQmfZRP9EAZJaYiThxEb4PxDQsGZ6eIep1qgYBm7soyR9X93v5kqNZiGNhj5ZUv54sRAPKii3x5gMpW3KsUyPRkg6R7LkC3fRww7cRZTu1J-fO0UV9IvkX_OSnoRBNZiKhG_89bkUBZa9lZO1_ixqOsa7X2zd3lETVxXZjzY9bLXS_BGmqx8n");'>
+							</div>
+							<div
+								class="absolute top-2 right-2 bg-yellow-400 text-yellow-900 text-xs font-bold px-2 py-1 rounded">
+								Контрольная закупка</div>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3
+								class="text-xl font-bold text-[var(--brand-dark-blue)] mb-2 leading-tight h-20 overflow-hidden">
+								FreshHome's New Product Line Passes Rigorous Testing</h3>
+							<p class="text-[var(--brand-gray)] text-sm mb-4 flex-grow h-20 overflow-hidden">Our latest
+								range of eco-friendly cleaning products has successfully passed all quality checks,
+								ensuring safety and effectiveness for your family.</p>
+							<p class="text-xs text-[var(--brand-light-gray)] mb-4">MARCH 15, 2024</p>
+							<a class="inline-flex items-center text-sm font-bold text-[var(--brand-blue)] hover:underline"
+								href="#">
+								Читать полностью
+								<svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+										stroke-width="2"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+					<div
+						class="flex flex-col bg-[var(--brand-white)] rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-xl">
+						<div class="w-full h-48 bg-center bg-cover"
+							style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJ1kRsTJhuPdeviqUkqGR8hXo-SnS3Nt6nNhQsSgYCj7nWnGpCzqjON9ZUXXSmsYySr2FVSHIbukop2gP7__nLvF6cK8lElxgxSMHr2GEo1W2v0CYwYCfpIlf85vndFdR7kKt3b-Kww6npmq6hWKwEoYzhsV39DzEBHsjkDP7hjKJY_J6-hBTsfr1pUguya_INOeKTRdfVIEwevOgbveS2IUuwVgSmNt0HvHuv7xAdVyu9IAJZmLb7RUPy4UXg7U_Cwl28VM7APmiO");'>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3
+								class="text-xl font-bold text-[var(--brand-dark-blue)] mb-2 leading-tight h-20 overflow-hidden">
+								FreshHome Supports Children's Health Initiative</h3>
+							<p class="text-[var(--brand-gray)] text-sm mb-4 flex-grow h-20 overflow-hidden">FreshHome is
+								proud to partner with local organizations to promote children's health and well-being in
+								our communities.</p>
+							<p class="text-xs text-[var(--brand-light-gray)] mb-4">MARCH 10, 2024</p>
+							<a class="inline-flex items-center text-sm font-bold text-[var(--brand-blue)] hover:underline"
+								href="#">
+								Читать полностью
+								<svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+										stroke-width="2"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+					<div
+						class="flex flex-col bg-[var(--brand-white)] rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-xl">
+						<div class="w-full h-48 bg-center bg-cover"
+							style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5SpXxZotRO1BhiUrMxjdTgorcBpnLLTQqfz0dhCyjJMmalSMeUnl2Som1Uld0EAcnYSSDsOLgjksOQ7MuHE5xs1gnGHzhX2vDqS8lOUP2IEFL3WCnuz5tIdYcPqzWNuWlTNxPiWtjrqeiX325iYHBToNvW6VqBdSkqhzLHBxqAjz73GXJ7q6gCFowKFAzoZkclZQm0T117bNTvOHOsGKMpo062t6PENC8PDkTI1_DpDgPO5C6u7gKQZzD2_tgSAknmFz66z1ivlBe");'>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3
+								class="text-xl font-bold text-[var(--brand-dark-blue)] mb-2 leading-tight h-20 overflow-hidden">
+								Join Our "Clean Hands, Happy Hearts" Campaign</h3>
+							<p class="text-[var(--brand-gray)] text-sm mb-4 flex-grow h-20 overflow-hidden">This spring,
+								we're launching a campaign to promote hand hygiene among children. Learn how you can
+								participate and make a difference.</p>
+							<p class="text-xs text-[var(--brand-light-gray)] mb-4">MARCH 5, 2024</p>
+							<a class="inline-flex items-center text-sm font-bold text-[var(--brand-blue)] hover:underline"
+								href="#">
+								Читать полностью
+								<svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+										stroke-width="2"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+					<div
+						class="flex flex-col bg-[var(--brand-white)] rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-xl">
+						<div class="w-full h-48 bg-center bg-cover"
+							style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCU0HvAw9q17e3qjj6BSEF1b1-ZbddlSScESHzY_9bLRUkuHpnQpdURvVOzjBeQuAhgqrlN4R-SVRRnlP4Owm1O271ug2mQ2952bWRkWEhIXH6lIlxMfaKOlGyAhSThxhxsiJXfkRoYf_0H0Ca2LMt6Y1W7Ivr-I1BZC8DBjdRlv543f_Z2hJNAappfXe8igIK7FnY3QozpPstYwJBamma_0XclXrDAa0UBF63V9qrw_cQifnz50mrOwYlHJXv7uNoMXM6vKhznLRnu");'>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3
+								class="text-xl font-bold text-[var(--brand-dark-blue)] mb-2 leading-tight h-20 overflow-hidden">
+								The Story of Yoko the Cat: Our Hygiene Mascot</h3>
+							<p class="text-[var(--brand-gray)] text-sm mb-4 flex-grow h-20 overflow-hidden">Meet Yoko,
+								the adorable feline face of FreshHome. Discover the inspiration behind our brand
+								character and his mission for a cleaner world.</p>
+							<p class="text-xs text-[var(--brand-light-gray)] mb-4">FEBRUARY 28, 2024</p>
+							<a class="inline-flex items-center text-sm font-bold text-[var(--brand-blue)] hover:underline"
+								href="#">
+								Читать полностью
+								<svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+										stroke-width="2"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+					<div
+						class="flex flex-col bg-[var(--brand-white)] rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-xl">
+						<div class="w-full h-48 bg-center bg-cover"
+							style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPl0uRca4GAfera6_pvYrsfcR9ctxtxJJbYIX3qQno_EpP5IDoHsZ3ThAjfYyYMuw05jlq8e4_Z1_YRfNuNp6xTIBM0_BFup2O3o8EJhpeK9M1gP6Gq_VA7detj5B5-XftbRbAF_5hoXuy1qBWuMvyw-RgrD6q2XCO3QyWncXuqUICh-oqnOwj9OE4MNYt7CyVJxT0Fkc-wrDLtsBQJw115VqYPDfssm1CUpsgDJtlum8VbvRh9kaCR7asgKvVJQTJ9Qc3YV7MQr2p");'>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3
+								class="text-xl font-bold text-[var(--brand-dark-blue)] mb-2 leading-tight h-20 overflow-hidden">
+								FreshHome at the Annual Family Wellness Expo</h3>
+							<p class="text-[var(--brand-gray)] text-sm mb-4 flex-grow h-20 overflow-hidden">Join us at
+								the Family Wellness Expo to discover our innovative products and learn more about
+								maintaining a healthy home environment.</p>
+							<p class="text-xs text-[var(--brand-light-gray)] mb-4">FEBRUARY 20, 2024</p>
+							<a class="inline-flex items-center text-sm font-bold text-[var(--brand-blue)] hover:underline"
+								href="#">
+								Читать полностью
+								<svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+										stroke-width="2"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+					<div
+						class="flex flex-col bg-[var(--brand-white)] rounded-lg shadow-md overflow-hidden transition-shadow hover:shadow-xl">
+						<div class="w-full h-48 bg-center bg-cover"
+							style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCzGqQVghTXF7xqqO-4i5x2vcg7URJ6Dt-s5kHE3CGb5HooFtl3e6TuAzV0U87CcFJUXAMUgmmmPSvBTXD5UDdYZoG-W5T_hWkwfA-8y2ZN8JtYm7v0u2MX4UhlCujqJzz09aBx7N2u2GW8b_mz-_Up9XdvUigZRtHjrsrMwWRAkghnWi_tsjJQ0L3a7OAtIlsgwS4deINkZK5UB1QRG6k5XyGpBV_zOon1vQS9k084fdr5twm2Uyd8mEbtij5Md6UK4UKrGwgCRdgb")'>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3
+								class="text-xl font-bold text-[var(--brand-dark-blue)] mb-2 leading-tight h-20 overflow-hidden">
+								Exclusive Promotions for FreshHome Loyalty Members</h3>
+							<p class="text-[var(--brand-gray)] text-sm mb-4 flex-grow h-20 overflow-hidden">As a thank
+								you to our loyal customers, we're offering special discounts and promotions on select
+								FreshHome products. Don't miss out!</p>
+							<p class="text-xs text-[var(--brand-light-gray)] mb-4">FEBRUARY 15, 2024</p>
+							<a class="inline-flex items-center text-sm font-bold text-[var(--brand-blue)] hover:underline"
+								href="#">
+								Читать полностью
+								<svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+									xmlns="http://www.w3.org/2000/svg">
+									<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+										stroke-width="2"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="mt-12 flex justify-center">
+					<nav class="flex items-center space-x-2">
+						<a class="px-3 py-1 rounded-md text-[var(--brand-gray)] hover:bg-slate-200" href="#">
+							<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"
+								xmlns="http://www.w3.org/2000/svg">
+								<path clip-rule="evenodd"
+									d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z"
+									fill-rule="evenodd"></path>
+							</svg>
+						</a>
+						<a class="px-3 py-1 rounded-md text-sm font-medium bg-[var(--brand-blue)] text-[var(--brand-white)]"
+							href="#">1</a>
+						<a class="px-3 py-1 rounded-md text-sm font-medium text-[var(--brand-gray)] hover:bg-slate-200"
+							href="#">2</a>
+						<a class="px-3 py-1 rounded-md text-sm font-medium text-[var(--brand-gray)] hover:bg-slate-200"
+							href="#">3</a>
+						<span class="px-3 py-1 text-sm font-medium text-[var(--brand-gray)]">...</span>
+						<a class="px-3 py-1 rounded-md text-sm font-medium text-[var(--brand-gray)] hover:bg-slate-200"
+							href="#">8</a>
+						<a class="px-3 py-1 rounded-md text-[var(--brand-gray)] hover:bg-slate-200" href="#">
+							<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"
+								xmlns="http://www.w3.org/2000/svg">
+								<path clip-rule="evenodd"
+									d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+									fill-rule="evenodd"></path>
+							</svg>
+						</a>
+					</nav>
+				</div>
+			</main>
+			<footer class="bg-[var(--brand-white)] border-t border-slate-200">
+				<div class="container mx-auto px-6 py-8">
+					<div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+						<p class="text-sm text-[var(--brand-gray)] mb-4 md:mb-0">© 2024 FreshHome. All rights reserved.
+						</p>
+						<div class="flex gap-6">
+							<a class="text-sm text-[var(--brand-gray)] hover:text-[var(--brand-blue)] transition-colors"
+								href="#">Privacy Policy</a>
+							<a class="text-sm text-[var(--brand-gray)] hover:text-[var(--brand-blue)] transition-colors"
+								href="#">Terms of Service</a>
+							<a class="text-sm text-[var(--brand-gray)] hover:text-[var(--brand-blue)] transition-colors"
+								href="#">Contact Us</a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</div>
+
+</body>
+
+</html>
